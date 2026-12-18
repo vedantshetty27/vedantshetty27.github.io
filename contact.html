@@ -1,40 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>The Lone Ascent</title>
+    <title>Contact | Vedant Shetty</title>
 </head>
-<!-- instagram.com/vedantshetty27 -->
 <body>
-    <header>
-        <a href="index.html"class="logo">Vedant Shetty</a>
-
-        <nav> 
-            <a href="about.html" class="active">About</a>
-            <a href="exp.html" class="active">Experience</a>
-            <a href="projects.html" class="active">Projects</a>
-            <a href="contact.html" class="active">Contact</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Vedant Shetty</a>
+            <nav aria-label="Main navigation">
+                <a href="about.html">About</a>
+                <a href="exp.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active" aria-current="page">Contact</a>
+            </nav>
+        </div>
     </header>
-    <section class="home">
+    <main class="home hero">
         <div class="home-img">
             <img src="images/contact.jpeg" alt="">
         </div>
-        <div class="home-content">
-            <h1>Reach <span> me</span></h1>
-            <h3 class="typing-me">at <span></span></h3>
-            <p>For work related to Individuals write me a mail.</p>
-            <p>For work related to Oraganisation Level DM me on LinkedIn.</p>
-            <p>For other stuff DM me on Discord.</p>
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/vedantshetty/"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="404.html"><i class="fa-brands fa-discord"></i></a>
+        <div class="home-content" tabindex="0" role="region" aria-labelledby="page-title">
+            <h1 id="page-title">Reach <span>me.</span></h1>
+            <p class="subtitle">Let's talk about your project.</p>
+            <p>For individual work or project inquiries, send me an email.</p>
+            <p>For organization-level inquiries and professional connections, reach out on LinkedIn.</p>
+            <div class="social-icons" aria-label="Social profiles">
+                <a href="https://www.linkedin.com/in/vedantshetty/" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/vedantshetty27" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://x.com/VedantShetty27" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
             </div>
             <a href="mailto:vedant@kalpinox.com" class="btn">Send me an email</a>
         </div>
-    </section>
+    </main>
 </body>
 </html>

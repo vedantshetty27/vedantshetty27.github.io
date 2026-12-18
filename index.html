@@ -1,41 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>The Lone Ascent</title>
+    <title>Vedant Shetty | The Lone Ascent</title>
 </head>
 <body>
-    <header>
-        <a href="#"class="logo">Vedant Shetty</a>
-<!-- ddg.kalpinox.com -->
-        <nav> 
-            <a href="about.html" class="active">About</a>
-            <a href="exp.html" class="active">Experience</a>
-            <a href="projects.html" class="active">Projects</a>
-            <a href="contact.html" class="active">Contact</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-current="page">Vedant Shetty</a>
+            <nav aria-label="Main navigation">
+                <a href="about.html">About</a>
+                <a href="exp.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
     </header>
-    <section class="home">
+    <main class="home hero">
         <div class="home-img">
             <img src="images/main.png" alt="">
         </div>
-        <div class="home-content">
-            <h1>Hi, It's <span>Vedant</span></h1>
-            <h3 class="typing-text">I'm a <span></span></h3>
-            <p>A Cybersecurity Professional, Ethical Hacker, </p>
-            <p>and researcher focused on real-time threat detection.</p>
-            <p>I mentors students and am designing my own cybersecurity course.</p>
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/vedantshetty/"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/vedantshetty27"><i class="fa-brands fa-github"></i></a>
-                <a href="https://x.com/VedantShetty27"><i class="fa-brands fa-x-twitter"></i></a>
+        <div class="home-content" tabindex="0" role="region" aria-labelledby="page-title">
+            <h1 id="page-title">Hi, I'm <span>Vedant.</span></h1>
+            <p class="subtitle">Cybersecurity engineer &amp; <span>entrepreneur</span></p>
+            <p>I work in ethical hacking, digital forensics, software engineering and threat detection.</p>
+            <p>Founder and CEO of <a class="company-link" href="https://kalpinox.com/">Kalpinox Private Limited</a>. I also mentor cybersecurity students.</p>
+            <div class="social-icons" aria-label="Social profiles">
+                <a href="https://www.linkedin.com/in/vedantshetty/" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/vedantshetty27" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://x.com/VedantShetty27" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
             </div>
             <a href="contact.html" class="btn">Hire a Hacker</a>
-            
         </div>
-    </section>
+    </main>
 </body>
 </html>

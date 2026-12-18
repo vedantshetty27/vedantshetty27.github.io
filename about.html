@@ -1,50 +1,52 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>About Lone Ascent</title>
+    <title>About | Vedant Shetty</title>
 </head>
 <body>
-    <header>
-        <a href="index.html" class="logo">Vedant Shetty</a>
-
-        <nav>
-            <a href="about.html" class="active">About</a>
-            <a href="exp.html" class="active">Experience</a>
-            <a href="projects.html" class="active">Projects</a>
-            <a href="contact.html" class="active">Contact</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Vedant Shetty</a>
+            <nav aria-label="Main navigation">
+                <a href="about.html" class="active" aria-current="page">About</a>
+                <a href="exp.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
     </header>
-    <section class="home">
+    <main class="home detail">
         <div class="home-img">
             <img src="images/about.jpg" alt="">
         </div>
-        <div class="home-content">
-            <h1>My <span>Skills</span></h1>
-            <h3 class="typing-skill">are <span></span></h3>
-            <!-- Education Section -->
-            <h2><span>Education</span></h2>
-            <p><strong>Bachelor of Engineering (B.E.)</strong> in Computer Science and Engineering</p>
-            <p><strong>Specialization:</strong> Internet of Things and Cyber Security with Blockchain Technology</p>
-            <p><strong>University:</strong> Mumbai University, India</p>
-            <hr style="margin-top: 20px;">
-
-            <!-- Internship Details -->
-            <h2><span>Skills</span></h2>
-            <p><strong>OSINT :</strong> I have the ability to efficiently locate and retrieve information available on the internet.</p>
-            <p><strong>Network Security :</strong> I am capable of setting up and securing a server from scratch, ensuring it is fully optimized for safe and reliable access over the internet.</p>
-            <p><strong>Pentesting :</strong> I possess the expertise to conduct thorough penetration testing, identifying vulnerabilities and securing systems against potential threats.</p>
-            <p><strong>Mentorship :</strong> I provide effective mentorship, guiding individuals with expertise and support to help them achieve their goals and develop their skills.</p>
-
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/vedantshetty/"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/vedantshetty27"><i class="fa-brands fa-github"></i></a>
-                <a href="https://x.com/VedantShetty27"><i class="fa-brands fa-x-twitter"></i></a>
+        <div class="home-content" tabindex="0" role="region" aria-labelledby="page-title">
+            <h1 id="page-title">My <span>Skills</span></h1>
+            <p class="subtitle">Security research, investigation &amp; engineering</p>
+            <section class="content-section">
+                <h2>Education</h2>
+                <p><strong>Bachelor of Engineering (B.E.)</strong> in Computer Science and Engineering</p>
+                <p>Specialization in Internet of Things and Cyber Security with Blockchain Technology, University of Mumbai, India.</p>
+            </section>
+            <section class="content-section">
+                <h2>Skills</h2>
+                <dl class="entries">
+                    <div><dt>OSINT</dt><dd>Finding and analyzing publicly available information.</dd></div>
+                    <div><dt>Network security</dt><dd>Setting up and securing servers, networks and infrastructure.</dd></div>
+                    <div><dt>Penetration testing</dt><dd>Identifying vulnerabilities, reporting findings and improving system security.</dd></div>
+                    <div><dt>Digital forensics</dt><dd>Investigative analysis, evidence review and incident response.</dd></div>
+                    <div><dt>Mentorship</dt><dd>Helping students develop practical cybersecurity skills.</dd></div>
+                </dl>
+            </section>
+            <div class="social-icons" aria-label="Social profiles">
+                <a href="https://www.linkedin.com/in/vedantshetty/" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/vedantshetty27" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://x.com/VedantShetty27" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
             </div>
         </div>
-    </section>
+    </main>
 </body>
 </html>

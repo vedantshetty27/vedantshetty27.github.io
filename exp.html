@@ -1,43 +1,85 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>The Lone Ascent</title>
+    <title>Experience | Vedant Shetty</title>
 </head>
 <body>
-    <header>
-        <a href="index.html"class="logo">Vedant Shetty</a>
-
-        <nav> 
-            <a href="about.html" class="active">About</a>
-            <a href="exp.html" class="active">Experience</a>
-            <a href="projects.html" class="active">Projects</a>
-            <a href="contact.html" class="active">Contact</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Vedant Shetty</a>
+            <nav aria-label="Main navigation">
+                <a href="about.html">About</a>
+                <a href="exp.html" class="active" aria-current="page">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
     </header>
-    <section class="home">
+    <main class="home detail">
         <div class="home-img">
             <img src="images/experience.jpg" alt="">
         </div>
-        <div class="home-content">
-            <h1>My <span>Experience</span></h1>
-            <h3 class="typing-exp">I'm currently a <span></span></h3>
-
-            <h2><span>Current Occupation</span></h2>
-            <p><strong>Company :</strong> <a href="https://podstechnologysolutions.com/" class="company-link"><u> PODS Technology Solutions</u></a></p>
-            <p><strong>Role :</strong> Cybersecurity Researcher</p>
-            <p><strong>Description : </strong>My role in this company is to work in Digital Forensics incl. Website Vulnerability Assesment and Incident Response. It also requires me to do RnD on my own tools for research purposes.</p>
-            <h2><span>No past experience as of now.</span></h2>
-
-            
+        <div class="home-content" tabindex="0" role="region" aria-labelledby="page-title">
+            <h1 id="page-title">My <span>Experience</span></h1>
+            <p class="subtitle">Security research, data protection &amp; leadership</p>
+            <section class="content-section">
+                <h2>Career timeline</h2>
+                <ol class="entries timeline">
+                    <li>
+                        <div class="entry-heading">
+                            <h3>Chief Executive Officer</h3>
+                            <span class="entry-meta">Oct 2025 – Present</span>
+                        </div>
+                        <p class="entry-company"><a href="https://kalpinox.com/">Kalpinox Private Limited</a></p>
+                        <p>Founder and director, overseeing technology strategy, product architecture and development across security, AI and IoT.</p>
+                    </li>
+                    <li>
+                        <div class="entry-heading">
+                            <h3>Cybersecurity Generalist</h3>
+                            <span class="entry-meta">Sep 2025 – Jun 2026</span>
+                        </div>
+                        <p class="entry-company">Encyphra Corporation</p>
+                    </li>
+                    <li>
+                        <div class="entry-heading">
+                            <h3>Google Student Ambassador</h3>
+                            <span class="entry-meta">Sep 2025 – Nov 2025</span>
+                        </div>
+                        <p class="entry-company">Google Student Ambassadors India · Part-time</p>
+                    </li>
+                    <li>
+                        <div class="entry-heading">
+                            <h3>Data Protection Officer</h3>
+                            <span class="entry-meta">Nov 2024 – Oct 2025</span>
+                        </div>
+                        <p class="entry-company">Cyber-I Consultancy Services · Part-time</p>
+                    </li>
+                    <li>
+                        <div class="entry-heading">
+                            <h3>Cybersecurity Researcher</h3>
+                            <span class="entry-meta">Sep 2024 – Aug 2025</span>
+                        </div>
+                        <p class="entry-company"><a href="https://podstechnologysolutions.com/">PODS Technology Solutions</a></p>
+                        <p>Digital forensics, vulnerability assessment, incident response, security tooling and student mentorship.</p>
+                    </li>
+                </ol>
+            </section>
+            <section class="content-section">
+                <h2>Training &amp; mentorship</h2>
+                <ul class="highlights">
+                    <li>Co-delivered DarkNet monitoring and intelligence training for Pune Police.</li>
+                    <li>Mentored student teams developing CTF platforms and challenges, including Chakravyuha.</li>
+                    <li>Delivered an introduction to CTF seminar at Lokmanya Tilak College of Engineering on 10 February 2025.</li>
+                </ul>
+            </section>
             <div class="social-icons">
-                <a href="https://www.linkedin.com/in/vedantshetty/"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/vedantshetty27"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/vedantshetty/" aria-label="View LinkedIn profile" title="View LinkedIn profile"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
             </div>
         </div>
-    </section>
+    </main>
 </body>
 </html>
